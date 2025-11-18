@@ -1,0 +1,2 @@
+# Kango
+Une entreprise technologique 
